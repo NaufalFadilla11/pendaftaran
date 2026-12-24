@@ -10,7 +10,7 @@ table{width:100%;border-collapse:collapse}th{color:#6b6f8c;font-size:.85rem}td,t
 details summary{cursor:pointer;margin:14px 0;font-weight:600}
 .b{display:inline-block;padding:3px 12px;border-radius:30px;font-size:.75rem;font-weight:600;background:#eceefa}.POSTED,.HADIR{background:#d7f7e6;color:#0f6b41}.RETRY,.PENDING{background:#fff1c9;color:#7a5200}.DITOLAK{background:#ffe0e1;color:#a5161b}`;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const page = (judul, isi) => `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${judul}</title><style>${CSS}</style><header><h1>${judul}</h1><a href="/">Pendaftaran</a><a href="/admin">Panel panitia</a></header><main>${isi}</main>`;
+const page = (judul, isi) => `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${judul}</title><style>${CSS}</style><header><h1>${judul}</h1><a href="/daftar">Pendaftaran</a><a href="/admin">Panel panitia</a></header><main>${isi}</main>`;
 const tombol = (url, t) => `<form method="post" action="${url}" onsubmit="return confirm('${t}?')"><button>${t}</button></form>`;
 const lencana = (k, t = k) => `<span class="b ${k}">${t}</span>`;
 const isian = (e = {}) => `<input name="nama" placeholder="Nama event" value="${esc(e.nama)}" required><input name="tanggal" type="date" value="${esc(e.tanggal)}" required>
